@@ -1,0 +1,45 @@
+.home {
+  min-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background-color: #f5fff7;
+  padding: 30px 15px;
+  font-family: Arial, sans-serif;
+}
+
+.home-head {
+  margin-bottom: 25px;
+}
+
+.home-head h1 {
+  font-size: 2.5;
+  color: #1a5d1a;
+  margin: 0;
+}
+
+.highlight {
+  color: #d4af37;
+}
+
+.home-head p {
+  font-size: 1.1;
+  color: #555;
+  margin-top: 10px;
+}
+
+.home-img {
+  width: 55%;
+  max-width: 300px;
+  border-radius: 15px;
+  overflow: hidden;
+  border: 5px solid #fff;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.home-img img {
+  width: 50%;
+  display: block;
+}
